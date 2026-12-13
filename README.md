@@ -1,3 +1,5 @@
+![Go WebAssembly — WebSockets in the browser with Go](.github/cover.png)
+
 # Go WebSocket WebAssembly Example (WIP)
 
 This project demonstrates how to set up a WebAssembly (WASM) module using Go, with a focus on establishing a WebSocket connection and interacting with the DOM from Go.
